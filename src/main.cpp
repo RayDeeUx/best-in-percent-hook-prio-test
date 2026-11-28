@@ -13,8 +13,8 @@ struct Settings {
 static Settings settings;
 
 class $modify(MyPlayLayer, PlayLayer) {
-  void postUpdate(float dt) {
-    PlayLayer::postUpdate(dt);
+  void updateProgressbar() {
+    PlayLayer::updateProgressbar();
     if (!settings.enabled || !m_percentageLabel || m_isPlatformer || m_isEditor) return;
 
     int best = this->m_level->getNormalPercent();
