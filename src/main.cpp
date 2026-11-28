@@ -20,7 +20,7 @@ class $modify(MyPlayLayer, PlayLayer) {
     int best = this->m_level->getNormalPercent();
     float percent = utils::numFromString<float>(std::string_view(m_percentageLabel->getString())).unwrapOrDefault();
 
-    m_percentageLabel->setString(fmt::format("{} / {}%", percent, best).c_str());
+    m_percentageLabel->setString(fmt::format("{}% / {}%", percent, best).c_str());
   }
 };
 
